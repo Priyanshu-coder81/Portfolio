@@ -103,19 +103,19 @@ const Header = () => {
           className="w-40 cursor-pointer lg:mr-10 mr-8 xl:mr-12"
         />
         <ul
-          className="hidden md:flex items-center gap-6 lg:gap-8 rounded-full px-12 py-3 bg-white shadow-sm bg-opacity-50 font-Ovo dark:border dark:border-white/50 dark:bg-transparent"
+          className="hidden lg:flex items-center gap-5 xl:gap-8 whitespace-nowrap rounded-full px-8 py-3bg-white shadow-sm bg-opacity-50 font-Ovo dark:border dark:border-white/50 dark:bg-transparent"
           ref={elementRef3}
         >
           <NavList />
         </ul>
         <div className="flex items-center gap-4">
-          <button onClick={toogleTheme}>
+          <button onClick={toogleTheme} aria-label="Toggle theme">
             <img src={moon} alt="" className="w-6 dark:hidden" />
             <img src={sun} alt="" className="w-6 hidden dark:block" />
           </button>
           <a
             href="#contact"
-            className="hidden lg:flex items-center gap-3 px-10 py-2.5 border border-gray-500 rounded-full ml-4 font-Ovo dark:border-white/50 "
+            className="hidden xl:flex items-center gap-3 px-10 py-2.5 border border-gray-500 rounded-full ml-4 font-Ovo dark:border-white/50 "
           >
             Contact{" "}
             <img src={arrow} alt="Image of sun" className="w-3 dark:hidden" />
@@ -125,7 +125,7 @@ const Header = () => {
               className="w-3 hidden dark:block"
             />
           </a>
-          <button className="block ml-3 md:hidden" onClick={handleOnClick}>
+          <button className="block ml-3 lg:hidden" aria-label="Open menu" onClick={handleOnClick}>
             <img src={menuBlack} alt="" className="w-6 dark:hidden" />
             <img src={menuWhite} alt="" className="w-6 hidden dark:block" />
           </button>
